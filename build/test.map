@@ -1,0 +1,287 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-init.o)
+                              build/./core/startup/startup_stm32f103c8tx.o (__libc_init_array)
+
+Discarded input sections
+
+ .text          0x00000000       0x14 build/./core/startup/startup_stm32f103c8tx.o
+ .data          0x00000000        0x0 build/./core/startup/startup_stm32f103c8tx.o
+ .bss           0x00000000        0x0 build/./core/startup/startup_stm32f103c8tx.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .group         0x00000000        0xc build/./core/src/main.o
+ .text          0x00000000        0x0 build/./core/src/main.o
+ .data          0x00000000        0x0 build/./core/src/main.o
+ .bss           0x00000000        0x0 build/./core/src/main.o
+ .text          0x00000000        0x0 C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-init.o)
+ .data          0x00000000        0x0 C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-init.o)
+ .bss           0x00000000        0x0 C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-init.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00010000         xr
+RAM              0x20000000         0x00005000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build/./core/startup/startup_stm32f103c8tx.o
+LOAD build/./core/src/main.o
+LOAD C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a
+LOAD C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++.a
+LOAD C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a
+LOAD C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a
+START GROUP
+LOAD C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a
+LOAD C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a
+END GROUP
+START GROUP
+LOAD C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a
+LOAD C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a
+LOAD C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a
+END GROUP
+                0x20005000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.vector_table   0x08000000      0x10c
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x10c build/./core/startup/startup_stm32f103c8tx.o
+                0x08000000                g_pfnVectors
+                0x0800010c                        . = ALIGN (0x4)
+
+.text           0x0800010c       0xa8
+                0x0800010c                        . = ALIGN (0x4)
+ *(.text)
+ *(.text*)
+ .text.Reset_Handler
+                0x0800010c       0x48 build/./core/startup/startup_stm32f103c8tx.o
+                0x0800010c                Reset_Handler
+ .text.Default_Handler
+                0x08000154        0x2 build/./core/startup/startup_stm32f103c8tx.o
+                0x08000154                RTC_Alarm_IRQHandler
+                0x08000154                EXTI2_IRQHandler
+                0x08000154                DebugMon_Handler
+                0x08000154                TIM1_CC_IRQHandler
+                0x08000154                HardFault_Handler
+                0x08000154                SysTick_Handler
+                0x08000154                PVD_IRQHandler
+                0x08000154                PendSV_Handler
+                0x08000154                NMI_Handler
+                0x08000154                EXTI3_IRQHandler
+                0x08000154                EXTI0_IRQHandler
+                0x08000154                I2C2_EV_IRQHandler
+                0x08000154                UsageFault_Handler
+                0x08000154                ADC1_2_IRQHandler
+                0x08000154                SPI1_IRQHandler
+                0x08000154                TAMPER_IRQHandler
+                0x08000154                DMA1_Channel4_IRQHandler
+                0x08000154                USART3_IRQHandler
+                0x08000154                RTC_IRQHandler
+                0x08000154                DMA1_Channel7_IRQHandler
+                0x08000154                CAN1_RX1_IRQHandler
+                0x08000154                TIM4_IRQHandler
+                0x08000154                I2C1_EV_IRQHandler
+                0x08000154                DMA1_Channel6_IRQHandler
+                0x08000154                TIM3_IRQHandler
+                0x08000154                RCC_IRQHandler
+                0x08000154                TIM1_TRG_COM_IRQHandler
+                0x08000154                DMA1_Channel1_IRQHandler
+                0x08000154                Default_Handler
+                0x08000154                EXTI15_10_IRQHandler
+                0x08000154                EXTI9_5_IRQHandler
+                0x08000154                SPI2_IRQHandler
+                0x08000154                MemManage_Handler
+                0x08000154                SVC_Handler
+                0x08000154                DMA1_Channel5_IRQHandler
+                0x08000154                EXTI4_IRQHandler
+                0x08000154                USB_LP_CAN1_RX0_IRQHandler
+                0x08000154                USB_HP_CAN1_TX_IRQHandler
+                0x08000154                DMA1_Channel3_IRQHandler
+                0x08000154                TIM1_UP_IRQHandler
+                0x08000154                WWDG_IRQHandler
+                0x08000154                TIM2_IRQHandler
+                0x08000154                TIM1_BRK_IRQHandler
+                0x08000154                EXTI1_IRQHandler
+                0x08000154                USART2_IRQHandler
+                0x08000154                I2C2_ER_IRQHandler
+                0x08000154                DMA1_Channel2_IRQHandler
+                0x08000154                CAN1_SCE_IRQHandler
+                0x08000154                FLASH_IRQHandler
+                0x08000154                BusFault_Handler
+                0x08000154                USART1_IRQHandler
+                0x08000154                I2C1_ER_IRQHandler
+                0x08000154                USBWakeUp_IRQHandler
+ .text.SystemInit
+                0x08000156        0x2 build/./core/src/main.o
+                0x08000156                SystemInit
+ .text._init    0x08000158        0x2 build/./core/src/main.o
+                0x08000158                _init
+ *fill*         0x0800015a        0x2 
+ .text.main     0x0800015c       0x10 build/./core/src/main.o
+                0x0800015c                main
+ .text.__libc_init_array
+                0x0800016c       0x48 C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-init.o)
+                0x0800016c                __libc_init_array
+                0x080001b4                        . = ALIGN (0x4)
+
+.glue_7         0x080001b4        0x0
+ .glue_7        0x080001b4        0x0 linker stubs
+
+.glue_7t        0x080001b4        0x0
+ .glue_7t       0x080001b4        0x0 linker stubs
+
+.vfp11_veneer   0x080001b4        0x0
+ .vfp11_veneer  0x080001b4        0x0 linker stubs
+
+.v4_bx          0x080001b4        0x0
+ .v4_bx         0x080001b4        0x0 linker stubs
+
+.iplt           0x080001b4        0x0
+ .iplt          0x080001b4        0x0 build/./core/startup/startup_stm32f103c8tx.o
+
+.rel.dyn        0x080001b4        0x0
+ .rel.iplt      0x080001b4        0x0 build/./core/startup/startup_stm32f103c8tx.o
+
+.rodata         0x080001b4        0x0
+                0x080001b4                        . = ALIGN (0x4)
+ *(.rodata)
+ *(.rodata*)
+                0x080001b4                        . = ALIGN (0x4)
+                0x080001b4                        _sidata = .
+
+.data           0x20000000        0x0 load address 0x080001b4
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+                0x20000000                        _edata = .
+                0x20000000                        . = ALIGN (0x4)
+                0x080001b4                        _data_addr = LOADADDR (.data)
+
+.igot.plt       0x20000000        0x0 load address 0x080001b4
+ .igot.plt      0x20000000        0x0 build/./core/startup/startup_stm32f103c8tx.o
+
+.preinit        0x080001b4        0x0
+                0x080001b4                        . = ALIGN (0x4)
+                0x080001b4                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+ *(.preinit_array*)
+                0x080001b4                        PROVIDE (__preinit_array_end = .)
+                0x080001b4                        . = ALIGN (0x4)
+
+.init           0x080001b4        0x0
+                0x080001b4                        . = ALIGN (0x4)
+                0x080001b4                        PROVIDE (__init_array_start = .)
+ *(.init_array)
+ *(.init_array*)
+                0x080001b4                        PROVIDE (__init_array_end = .)
+                0x080001b4                        . = ALIGN (0x4)
+
+.fini           0x080001b4        0x0
+                0x080001b4                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(.fini_array)
+ *(.fini_array*)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x080001b4                        . = ALIGN (0x4)
+
+.bss            0x20000000        0x0
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sbss = .
+                0x20000000                        __bss_start__ = .
+ *(.bss)
+ *(.bss*)
+ *(COMMON)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _ebss = .
+                0x20000000                        __bss_end__ = .
+                0x20000000                        end = .
+                0x20000000                        _end = end
+                0x20000000                        __end = end
+
+.dynamic_allocations
+                0x20000000        0x0
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _ssystem_ram = .
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _esystem_ram = .
+OUTPUT(build/test.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 build/./core/startup/startup_stm32f103c8tx.o
+ .ARM.attributes
+                0x00000021       0x2d build/./core/src/main.o
+ .ARM.attributes
+                0x0000004e       0x2d C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-init.o)
+
+.comment        0x00000000       0x43
+ .comment       0x00000000       0x43 build/./core/src/main.o
+                                 0x44 (size before relaxing)
+
+.debug_info     0x00000000       0xbe
+ .debug_info    0x00000000       0xbe build/./core/src/main.o
+
+.debug_abbrev   0x00000000       0x74
+ .debug_abbrev  0x00000000       0x74 build/./core/src/main.o
+
+.debug_loclists
+                0x00000000       0x17
+ .debug_loclists
+                0x00000000       0x17 build/./core/src/main.o
+
+.debug_aranges  0x00000000       0x30
+ .debug_aranges
+                0x00000000       0x30 build/./core/src/main.o
+
+.debug_rnglists
+                0x00000000       0x1f
+ .debug_rnglists
+                0x00000000       0x1f build/./core/src/main.o
+
+.debug_macro    0x00000000     0xffdf
+ .debug_macro   0x00000000       0xc7 build/./core/src/main.o
+ .debug_macro   0x000000c7      0xb6e build/./core/src/main.o
+ .debug_macro   0x00000c35       0x2e build/./core/src/main.o
+ .debug_macro   0x00000c63       0x22 build/./core/src/main.o
+ .debug_macro   0x00000c85       0x1c build/./core/src/main.o
+ .debug_macro   0x00000ca1       0x22 build/./core/src/main.o
+ .debug_macro   0x00000cc3       0x56 build/./core/src/main.o
+ .debug_macro   0x00000d19       0x51 build/./core/src/main.o
+ .debug_macro   0x00000d6a      0x103 build/./core/src/main.o
+ .debug_macro   0x00000e6d       0x6a build/./core/src/main.o
+ .debug_macro   0x00000ed7      0x1df build/./core/src/main.o
+ .debug_macro   0x000010b6       0x1c build/./core/src/main.o
+ .debug_macro   0x000010d2       0x22 build/./core/src/main.o
+ .debug_macro   0x000010f4       0xbd build/./core/src/main.o
+ .debug_macro   0x000011b1      0xd23 build/./core/src/main.o
+ .debug_macro   0x00001ed4     0xe09e build/./core/src/main.o
+ .debug_macro   0x0000ff72       0x6d build/./core/src/main.o
+
+.debug_line     0x00000000      0x32c
+ .debug_line    0x00000000      0x32c build/./core/src/main.o
+
+.debug_str      0x00000000    0x54749
+ .debug_str     0x00000000    0x54749 build/./core/src/main.o
+                              0x54962 (size before relaxing)
+
+.debug_frame    0x00000000       0x6c
+ .debug_frame   0x00000000       0x40 build/./core/src/main.o
+ .debug_frame   0x00000040       0x2c C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-init.o)

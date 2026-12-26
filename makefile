@@ -14,8 +14,7 @@ LD_SCRIPT = $(shell find $(CORE_DIR) -name *.ld)
 STARTUP = $(shell find $(CORE_DIR) -name *.s)
 
 # Define the chip architecture
-MCU_SPEC = cortex-m4
-FPU_SPEC = fpv4-sp-d16
+MCU_SPEC = cortex-m3
 
 # Add the 'core' directory to the directories where to search for the include directories 
 ifneq (,$(wildcard $(CORE_DIR)))
@@ -44,13 +43,12 @@ C_SRCS = $(shell find $(CORE_DIR) $(DRIVERS_DIR) $(LIB_DIR) -name '*.c')
 CPP_SRCS = $(shell find $(CORE_DIR) $(DRIVERS_DIR) $(LIB_DIR) -name '*.cpp')
 
 # Toolchain definitions (ARM bare metal defaults)
-TOOLCHAIN = /usr
-CPP = $(TOOLCHAIN)/bin/arm-none-eabi-g++
-AS  = $(TOOLCHAIN)/bin/arm-none-eabi-gcc
-LD  = $(TOOLCHAIN)/bin/arm-none-eabi-ld
-OC  = $(TOOLCHAIN)/bin/arm-none-eabi-objcopy
-OD  = $(TOOLCHAIN)/bin/arm-none-eabi-objdump
-OS  = $(TOOLCHAIN)/bin/arm-none-eabi-size
+CPP = arm-none-eabi-g++
+AS  = arm-none-eabi-gcc
+LD  = arm-none-eabi-ld
+OC  = arm-none-eabi-objcopy
+OD  = arm-none-eabi-objdump
+OS  = arm-none-eabi-size
 
 # Assembly directives.
 ASFLAGS += -c
@@ -61,11 +59,9 @@ ASFLAGS += -Wall
 ASFLAGS += -fmessage-length=0
 
 # C and C++ compilation directives
+CPPFLAGS += -DSTM32F103xB #unique
 CPPFLAGS += -mcpu=$(MCU_SPEC)
 CPPFLAGS += -mthumb
-CPPFLAGS += -march=armv7e-m
-CPPFLAGS += -mfloat-abi=hard
-CPPFLAGS += -mfpu=$(FPU_SPEC)
 CPPFLAGS += -Wall
 CPPFLAGS += -g3
 CPPFLAGS += -Og
@@ -81,10 +77,7 @@ CPPFLAGS += $(INC_DIRS_FLAG)
 LSCRIPT = $(LD_SCRIPT)
 LFLAGS += -mcpu=$(MCU_SPEC)
 LFLAGS += -mthumb
-LFLAGS += -mfloat-abi=hard
-LFLAGS += -mfpu=$(FPU_SPEC)
 LFLAGS += -Wall
-LFLAGS += -march=armv7e-m
 LFLAGS += --static
 LFLAGS += --specs=nosys.specs
 #LFLAGS += -nostdlib # Uncomment in order NOT to include the standard library
@@ -162,4 +155,4 @@ debug:
 # Flash the code into the board
 .PHONY: flash
 flash:
-	st-flash --reset write $(TARGET).bin 0x08000000
+	STM32_Programmer_CLI -c port=SWD -w $(TARGET).bin 0x08000000 -v -rst
