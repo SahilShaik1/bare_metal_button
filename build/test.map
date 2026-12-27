@@ -64,7 +64,7 @@ END GROUP
                 0x08000000                g_pfnVectors
                 0x0800010c                        . = ALIGN (0x4)
 
-.text           0x0800010c       0xa8
+.text           0x0800010c       0xe4
                 0x0800010c                        . = ALIGN (0x4)
  *(.text)
  *(.text*)
@@ -132,94 +132,102 @@ END GROUP
  .text._init    0x08000158        0x2 build/./core/src/main.o
                 0x08000158                _init
  *fill*         0x0800015a        0x2 
- .text.main     0x0800015c       0x10 build/./core/src/main.o
+ .text.main     0x0800015c       0x4c build/./core/src/main.o
                 0x0800015c                main
  .text.__libc_init_array
-                0x0800016c       0x48 C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-init.o)
-                0x0800016c                __libc_init_array
-                0x080001b4                        . = ALIGN (0x4)
+                0x080001a8       0x48 C:/ST/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a(libc_a-init.o)
+                0x080001a8                __libc_init_array
+                0x080001f0                        . = ALIGN (0x4)
 
-.glue_7         0x080001b4        0x0
- .glue_7        0x080001b4        0x0 linker stubs
+.glue_7         0x080001f0        0x0
+ .glue_7        0x080001f0        0x0 linker stubs
 
-.glue_7t        0x080001b4        0x0
- .glue_7t       0x080001b4        0x0 linker stubs
+.glue_7t        0x080001f0        0x0
+ .glue_7t       0x080001f0        0x0 linker stubs
 
-.vfp11_veneer   0x080001b4        0x0
- .vfp11_veneer  0x080001b4        0x0 linker stubs
+.vfp11_veneer   0x080001f0        0x0
+ .vfp11_veneer  0x080001f0        0x0 linker stubs
 
-.v4_bx          0x080001b4        0x0
- .v4_bx         0x080001b4        0x0 linker stubs
+.v4_bx          0x080001f0        0x0
+ .v4_bx         0x080001f0        0x0 linker stubs
 
-.iplt           0x080001b4        0x0
- .iplt          0x080001b4        0x0 build/./core/startup/startup_stm32f103c8tx.o
+.iplt           0x080001f0        0x0
+ .iplt          0x080001f0        0x0 build/./core/startup/startup_stm32f103c8tx.o
 
-.rel.dyn        0x080001b4        0x0
- .rel.iplt      0x080001b4        0x0 build/./core/startup/startup_stm32f103c8tx.o
+.rel.dyn        0x080001f0        0x0
+ .rel.iplt      0x080001f0        0x0 build/./core/startup/startup_stm32f103c8tx.o
 
-.rodata         0x080001b4        0x0
-                0x080001b4                        . = ALIGN (0x4)
+.rodata         0x080001f0        0x0
+                0x080001f0                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
-                0x080001b4                        . = ALIGN (0x4)
-                0x080001b4                        _sidata = .
+                0x080001f0                        . = ALIGN (0x4)
+                0x080001f0                        _sidata = .
 
-.data           0x20000000        0x0 load address 0x080001b4
+.data           0x20000000        0xc load address 0x080001f0
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
  *(.data*)
-                0x20000000                        _edata = .
-                0x20000000                        . = ALIGN (0x4)
-                0x080001b4                        _data_addr = LOADADDR (.data)
+ .data.GPIOB_CRH
+                0x20000000        0x4 build/./core/src/main.o
+                0x20000000                GPIOB_CRH
+ .data.RCC_APB2ENR
+                0x20000004        0x4 build/./core/src/main.o
+                0x20000004                RCC_APB2ENR
+ .data.GPIO_B   0x20000008        0x4 build/./core/src/main.o
+                0x20000008                GPIO_B
+                0x2000000c                        _edata = .
+                0x2000000c                        . = ALIGN (0x4)
+                0x080001f0                        _data_addr = LOADADDR (.data)
 
-.igot.plt       0x20000000        0x0 load address 0x080001b4
- .igot.plt      0x20000000        0x0 build/./core/startup/startup_stm32f103c8tx.o
+.igot.plt       0x2000000c        0x0 load address 0x080001fc
+ .igot.plt      0x2000000c        0x0 build/./core/startup/startup_stm32f103c8tx.o
 
-.preinit        0x080001b4        0x0
-                0x080001b4                        . = ALIGN (0x4)
-                0x080001b4                        PROVIDE (__preinit_array_start = .)
+.preinit        0x080001fc        0x0
+                0x080001fc                        . = ALIGN (0x4)
+                0x080001fc                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array)
  *(.preinit_array*)
-                0x080001b4                        PROVIDE (__preinit_array_end = .)
-                0x080001b4                        . = ALIGN (0x4)
+                0x080001fc                        PROVIDE (__preinit_array_end = .)
+                0x080001fc                        . = ALIGN (0x4)
 
-.init           0x080001b4        0x0
-                0x080001b4                        . = ALIGN (0x4)
-                0x080001b4                        PROVIDE (__init_array_start = .)
+.init           0x080001fc        0x0
+                0x080001fc                        . = ALIGN (0x4)
+                0x080001fc                        PROVIDE (__init_array_start = .)
  *(.init_array)
  *(.init_array*)
-                0x080001b4                        PROVIDE (__init_array_end = .)
-                0x080001b4                        . = ALIGN (0x4)
+                0x080001fc                        PROVIDE (__init_array_end = .)
+                0x080001fc                        . = ALIGN (0x4)
 
-.fini           0x080001b4        0x0
-                0x080001b4                        . = ALIGN (0x4)
+.fini           0x080001fc        0x0
+                0x080001fc                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(.fini_array)
  *(.fini_array*)
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x080001b4                        . = ALIGN (0x4)
+                0x080001fc                        . = ALIGN (0x4)
 
-.bss            0x20000000        0x0
-                0x20000000                        . = ALIGN (0x4)
-                0x20000000                        _sbss = .
-                0x20000000                        __bss_start__ = .
+.bss            0x2000000c        0x0
+                0x2000000c                        . = ALIGN (0x4)
+                0x2000000c                        _sbss = .
+                0x2000000c                        __bss_start__ = .
  *(.bss)
  *(.bss*)
  *(COMMON)
-                0x20000000                        . = ALIGN (0x4)
-                0x20000000                        _ebss = .
-                0x20000000                        __bss_end__ = .
-                0x20000000                        end = .
-                0x20000000                        _end = end
-                0x20000000                        __end = end
+                0x2000000c                        . = ALIGN (0x4)
+                0x2000000c                        _ebss = .
+                0x2000000c                        __bss_end__ = .
+                0x2000000c                        end = .
+                0x2000000c                        _end = end
+                0x2000000c                        __end = end
 
 .dynamic_allocations
-                0x20000000        0x0
-                0x20000000                        . = ALIGN (0x4)
-                0x20000000                        _ssystem_ram = .
-                0x20000000                        . = ALIGN (0x4)
-                0x20000000                        _esystem_ram = .
+                0x2000000c        0x0
+                0x2000000c                        . = ALIGN (0x4)
+                0x2000000c                        _ssystem_ram = .
+                0x2000000c                        . = ALIGN (0x4)
+                0x2000000c                        _esystem_ram = .
 OUTPUT(build/test.elf elf32-littlearm)
 LOAD linker stubs
 
@@ -236,16 +244,16 @@ LOAD linker stubs
  .comment       0x00000000       0x43 build/./core/src/main.o
                                  0x44 (size before relaxing)
 
-.debug_info     0x00000000       0xbe
- .debug_info    0x00000000       0xbe build/./core/src/main.o
+.debug_info     0x00000000      0x186
+ .debug_info    0x00000000      0x186 build/./core/src/main.o
 
-.debug_abbrev   0x00000000       0x74
- .debug_abbrev  0x00000000       0x74 build/./core/src/main.o
+.debug_abbrev   0x00000000       0xd3
+ .debug_abbrev  0x00000000       0xd3 build/./core/src/main.o
 
 .debug_loclists
-                0x00000000       0x17
+                0x00000000       0x29
  .debug_loclists
-                0x00000000       0x17 build/./core/src/main.o
+                0x00000000       0x29 build/./core/src/main.o
 
 .debug_aranges  0x00000000       0x30
  .debug_aranges
@@ -275,12 +283,12 @@ LOAD linker stubs
  .debug_macro   0x00001ed4     0xe09e build/./core/src/main.o
  .debug_macro   0x0000ff72       0x6d build/./core/src/main.o
 
-.debug_line     0x00000000      0x32c
- .debug_line    0x00000000      0x32c build/./core/src/main.o
+.debug_line     0x00000000      0x35f
+ .debug_line    0x00000000      0x35f build/./core/src/main.o
 
-.debug_str      0x00000000    0x54749
- .debug_str     0x00000000    0x54749 build/./core/src/main.o
-                              0x54962 (size before relaxing)
+.debug_str      0x00000000    0x547c1
+ .debug_str     0x00000000    0x547c1 build/./core/src/main.o
+                              0x54a0a (size before relaxing)
 
 .debug_frame    0x00000000       0x6c
  .debug_frame   0x00000000       0x40 build/./core/src/main.o
